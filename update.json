@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "version_name": "2026.12.21.1",
+  "version_name": "2026.12.23.1",
   "update_priority": 1,
-  "update_notes": "Initial QuranMod release",
+  "update_notes": "Added manual Check for updates and switched app update checks to QuranMod GitHub Releases; keeps all upstream features.",
   "apk_url": "https://github.com/mikan01/quranmod/releases/latest"
 }
