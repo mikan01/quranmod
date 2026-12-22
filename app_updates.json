@@ -1,8 +1,8 @@
 [
   {
-    "version": 2,
-    "version_name": "2026.12.22.1",
-    "update_priority": 1,
-    "update_notes": "Quranly purple icon, Indopak (tajweed) moved last, removed Tajweed popup bar, expanded Tajweed color rules."
+    "version": 231111150,
+    "version_name": "2026.12.23.1",
+    "update_priority": 2,
+    "update_notes": "- Added **Check for updates** in Settings \u2192 Other settings with an update dialog and release notes.\n- App update checks and update links now use QuranMod GitHub Releases.\n- Keeps all upstream QuranApp features; includes the latest QuranMod improvements."
   }
 ]
