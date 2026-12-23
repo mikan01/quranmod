@@ -1,8 +1,8 @@
 [
   {
-    "version": 231111150,
-    "version_name": "2026.12.23.1",
+    "version": 231111151,
+    "version_name": "2026.12.23.2",
     "update_priority": 2,
-    "update_notes": "- Added **Check for updates** in Settings \u2192 Other settings with an update dialog and release notes.\n- App update checks and update links now use QuranMod GitHub Releases.\n- Keeps all upstream QuranApp features; includes the latest QuranMod improvements."
+    "update_notes": "- Complete Hindi UI translation and adjustable Surah list header.\n- Drag-and-drop favourite Surahs with persistent ordering.\n- Improved footnote reference visibility and optional inline footnotes.\n- Added bundled Mufti Muhammad Taqi Usmani English translation.\n- Includes manual Check for updates and QuranMod GitHub Releases update source."
   }
 ]
