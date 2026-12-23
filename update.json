@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "version_name": "2026.12.23.1",
+  "version": 231111151,
+  "version_name": "2026.12.23.2",
   "update_priority": 1,
-  "update_notes": "Added manual Check for updates and switched app update checks to QuranMod GitHub Releases; keeps all upstream features.",
+  "update_notes": "Hindi UI localization, adjustable Surah header, favourite Surah drag reorder, improved footnotes with optional inline footnotes, and Mufti Muhammad Taqi Usmani English translation.",
   "apk_url": "https://github.com/mikan01/quranmod/releases/latest"
 }
